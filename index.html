@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E1723">
+  <meta name="description" content="Find the right business support, services, and collaboration opportunities with Remver.">
+  <title>Remver Business Partner Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div class="announcement"><i></i>The Remver business network <span>·</span> Built to help your business move forward</div>
+<header class="header">
+  <a class="brand" href="#"><span class="brand-mark">R</span><b>REMVER<sup>™</sup></b></a>
+  <nav id="nav"><a href="#pillars">Explore by pillar</a><a href="#directory">Find a professional</a><a href="#how">How it works</a></nav>
+  <div class="head-actions"><button class="link-btn" data-open-apply>List your business</button><button class="btn btn-dark btn-sm" data-signin>Sign in <span>→</span></button></div>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><i></i> YOUR BUSINESS. YOUR NEXT MOVE.</div>
+    <h1>Good businesses<br>don’t grow <em>alone.</em></h1>
+    <p>Find the right people, expertise, and partnerships to help you start, run, grow, and protect your business.</p>
+    <div class="hero-buttons"><button class="btn btn-red" data-scroll="directory">Explore the directory <span>→</span></button><a class="arrow-link" href="#pillars">Discover how we help ↗</a></div>
+    <div class="hero-note">♧ <span>Free to browse. Built for business owners.</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    <div class="orbit-center"><span class="brand-mark big">R</span><small>YOUR BUSINESS<br><b>SUPPORT NETWORK</b></small></div>
+    <div class="orbit-item oi-start"><span class="symbol pink">✦</span><div><b>START</b><small>Build your foundation</small></div></div>
+    <div class="orbit-item oi-run"><span class="symbol blue">⚙</span><div><b>RUN</b><small>Make it work</small></div></div>
+    <div class="orbit-item oi-grow"><span class="symbol gold">↗</span><div><b>GROW</b><small>Reach your potential</small></div></div>
+    <div class="orbit-item oi-protect"><span class="symbol green">◇</span><div><b>PROTECT</b><small>Keep it resilient</small></div></div>
+    <div class="orbit-caption">Four pillars. One stronger business.</div>
+  </div>
+</section>
+<section class="search-section" id="directory">
+  <div class="center-intro"><label class="kicker">THE DIRECTORY</label><h2>What does your business<br>need help with?</h2><p>Search professional support or find people to build something with.</p></div>
+  <div class="search-box">
+    <div class="search-fields">
+      <label class="field field-wide"><b>Search for a service or skill</b><div><span>⌕</span><input id="query" placeholder="e.g. accounting, business plan, marketing"></div></label>
+      <label class="field"><b>Business pillar</b><div><span>▦</span><select id="pillar"><option>All pillars</option><option>START</option><option>RUN</option><option>GROW</option><option>PROTECT</option><option>OTHER</option></select></div></label>
+      <label class="field"><b>Location / service area</b><div><span>⌖</span><input id="location" placeholder="City, region or remote"></div></label>
+    </div>
+    <div class="search-actions"><div class="relations"><b>I'm looking to</b><button class="chip active" data-relation="Any relationship">All</button><button class="chip" data-relation="Hire a provider">Hire a provider</button><button class="chip" data-relation="Explore a partnership">Explore a partnership</button><button class="chip" data-relation="Find a collaborator">Find a collaborator</button></div><button class="btn btn-red" id="searchBtn">Search directory <span>⌕</span></button></div>
+  </div>
+</section>
+<section class="pillars" id="pillars">
+  <div class="section-heading"><div><label class="kicker">SUPPORT AT EVERY STAGE</label><h2>Four pillars. <em>Every possibility.</em></h2></div><p>Whether you’re just getting started or planning your next big move, find the support that fits.</p></div>
+  <div class="pillar-grid">
+    <button class="pillar-card" data-pillar="START"><div class="pillar-top"><span class="pillar-symbol p-pink">✦</span><small>01</small></div><h3>Start</h3><p>Turn your idea into a properly structured business.</p><div class="pillar-tags">Business plans · Entity formation · Legal setup</div><span class="pillar-go">Explore start ↗</span></button>
+    <button class="pillar-card" data-pillar="RUN"><div class="pillar-top"><span class="pillar-symbol p-blue">⚙</span><small>02</small></div><h3>Run</h3><p>Keep your business operating smoothly and confidently.</p><div class="pillar-tags">Accounting · HR · Operations · Technology</div><span class="pillar-go">Explore run ↗</span></button>
+    <button class="pillar-card" data-pillar="GROW"><div class="pillar-top"><span class="pillar-symbol p-gold">↗</span><small>03</small></div><h3>Grow</h3><p>Build visibility, revenue, and new opportunities.</p><div class="pillar-tags">Marketing · Branding · Financing · Digital</div><span class="pillar-go">Explore grow ↗</span></button>
+    <button class="pillar-card" data-pillar="PROTECT"><div class="pillar-top"><span class="pillar-symbol p-green">◇</span><small>04</small></div><h3>Protect</h3><p>Manage risk and safeguard what you’re building.</p><div class="pillar-tags">Legal · Insurance · Compliance · Continuity</div><span class="pillar-go">Explore protect ↗</span></button>
+  </div>
+  <div class="other-row"><span class="other-icon">?</span><div><b>Looking for something else?</b><p>Explore specialist services in our flexible Other category.</p></div><button class="arrow-link" data-pillar="OTHER">Explore other services →</button></div>
+</section>
+<section class="listings">
+  <div class="section-heading"><div><label class="kicker">MEET YOUR NEXT CONNECTION</label><h2>People who can help<br><em>move you forward.</em></h2></div><div class="listing-intro"><p>Discover service providers, potential partners, and collaborators for your business journey.</p><button class="arrow-link" data-open-apply>Are you a professional? Join the directory →</button></div></div>
+  <div class="demo-banner" id="demoBanner"><span>✦</span><div><b>Frontend preview — illustrative test profiles</b><small>These are design placeholders only, not real directory members. They will be removed before production launch.</small></div><button id="hideDemo" aria-label="Hide preview listings">×</button></div>
+  <div class="results-row"><span id="resultCount">3 preview listings</span><button id="clearFilters">× Clear filters</button></div>
+  <div class="listing-grid" id="listingGrid"></div>
+  <p class="listing-disclaimer">This directory preview uses clearly labelled test profiles. Real provider listings will only be published after Remver’s review and approval process.</p>
+</section>
+<section class="how" id="how"><div><label class="kicker">SIMPLE. PURPOSEFUL. CONNECTED.</label><h2>Finding support<br>shouldn’t be <em>complicated.</em></h2><p>We’re making it easier to find the right expertise and connections for your business, wherever you are in the journey.</p><button class="btn btn-dark" data-scroll="directory">Start exploring →</button></div><div class="steps"><article><span>01</span><div><b>Tell us what you need</b><p>Search by service, business pillar, location, or the kind of connection you’re looking for.</p></div></article><article><span>02</span><div><b>Explore your options</b><p>Review provider profiles, services, specialties, and public business information.</p></div></article><article><span>03</span><div><b>Make the connection</b><p>Contact a professional or explore a partnership that helps your business take its next step.</p></div></article></div></section>
+<section class="provider-cta"><div class="cta-copy"><label class="kicker light">FOR PROFESSIONALS & COMPANIES</label><h2>Your expertise can<br>help a business <em>thrive.</em></h2><p>Join a growing network of professionals and organisations helping businesses move forward. Apply to be listed and make the connections that matter.</p><button class="btn btn-white" data-open-apply>Apply to join the directory →</button><small>Every application is reviewed before a listing is published.</small></div><div class="cta-benefits"><article><span>▦</span><div><b>Showcase your services</b><small>Make your expertise easier to discover.</small></div></article><article><span>⇄</span><div><b>Find new connections</b><small>Explore partnerships and collaboration.</small></div></article><article><span>✓</span><div><b>Build trust transparently</b><small>Clear review criteria and profile controls.</small></div></article></div></section>
+<section class="trust"><span>◇</span><div><b>Designed for discovery. Built around informed decisions.</b><p>Directory listings do not guarantee provider quality or outcomes. Business owners should evaluate providers, check relevant credentials and references, and make their own hiring or partnership decisions.</p></div><a href="#footer">Our principles ↗</a></section>
+</main>
+<footer id="footer"><div class="footer-top"><div><a class="brand" href="#"><span class="brand-mark">R</span><b>REMVER<sup>™</sup></b></a><p>Helping businesses find the support<br>and connections to move forward.</p></div><div class="footer-col"><b>Explore</b><a href="#pillars">Business pillars</a><a href="#directory">Directory</a><a href="#how">How it works</a></div><div class="footer-col"><b>Join Remver</b><button data-open-apply>List your business</button><button data-signin>Sign in</button></div><div class="footer-col"><b>Information</b><a href="#footer">Privacy policy</a><a href="#footer">Terms of use</a><a href="#footer">Report a listing</a></div></div><div class="footer-bottom"><span>© 2026 REMVER™. All rights reserved.</span><span>Business Partner Directory · Frontend preview</span></div></footer>
+<div class="modal-overlay" id="modal"><div class="modal"><button class="modal-x" id="closeModal">×</button><div id="modalContent"><label class="kicker">PROVIDER APPLICATION</label><h2>Bring your expertise<br>to the <em>Remver network.</em></h2><p>Start with your details. The full provider application flow will be connected during backend development.</p><form id="applyForm"><label>Individual or company name<input required placeholder="Your business name"></label><label>Business email<input type="email" required placeholder="name@company.com"></label><label>What best describes you?<select required><option value="">Select a role</option><option>Professional / service provider</option><option>Company</option><option>Potential partner or collaborator</option><option>Both provider and partner</option></select></label><label>Primary business pillar<select required><option value="">Choose a pillar</option><option>START</option><option>RUN</option><option>GROW</option><option>PROTECT</option><option>OTHER</option></select></label><button class="btn btn-red form-submit">Continue application →</button><small>Preview only. Your details are not transmitted or saved.</small></form></div></div></div>
+<div class="toast" id="toast"></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
