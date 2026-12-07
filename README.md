@@ -107,3 +107,11 @@ These are frontend-only concepts. The provider application does not transmit or 
 The owner demo workspace now has navigation concepts for overview, saved profiles, inquiry history, business profile editing, and account settings. The provider workspace has dashboard navigation to profile editing, application status, and account settings. The admin demo console includes tabs for overview, applications, listings, reports, review policy, and settings, with illustrative sample content.
 
 All dashboard actions remain client-side mock interactions. No demo user is authenticated, no sample records are real, and changes/decisions/reports are not persisted. Keep these bypasses and mock dashboards out of production or protect them behind an authenticated staging/demo mode.
+
+
+## Revised demo login and multi-page site
+
+- Sign-in screen includes role-specific demo buttons for Owner, Provider, and Admin. Clicking a button autofills a demo email and password; clicking Sign in routes to the matching role dashboard populated with illustrative mock data. This is a client-side demo bypass only, not authentication, and should be disabled/protected before production.
+- Separate standalone pages added: `directory.html`, `how-it-works.html`, and `about.html`. Landing-page top navigation now links to these pages rather than jumping between sections on the homepage.
+- Homepage expanded with additional directory value proposition and an About Remver section. The About page summarizes Remver's official positioning and links to https://www.remver.com/ and https://www.remver.com/about. Content was aligned to the public site: institutional strategy, AI governance, operating discipline, responsible growth, risk and resilience.
+- Directory page contains illustrative sample profiles only. No actual providers, real contact functionality, or backend search is connected.
