@@ -78,6 +78,14 @@ The current frontend preview now includes:
 All portal screens use mock/demo content. Forms do not persist data, authentication is not active, emails are not sent, provider approvals are not recorded, and admin actions do not change listings. The demo admin queue is illustrative only. Backend integration and real role/permission enforcement are not implemented.
 
 
+## Applicant and directory trust flows
+
+- Application status tracker concept with review stages, reviewer feedback, and an applicant resubmission action.
+- Report-a-listing form concept for inaccurate details, credential concerns, misleading claims, spam, or safety issues; report action accessible from a demo provider profile.
+- Provider dashboard links to the application status tracker. Profile detail preview offers contact and report actions.
+
+These are UI-only previews. Reporting is not delivered to moderators, status feedback is not real, and no personal data is stored. Production needs secure report intake, privacy-conscious follow-up, abuse controls, moderation triage, and auditable status notifications.
+
 ## Latest frontend workflow screens
 
 - Multi-step provider application wizard (About you, Business details, Services & interests, Credentials/consents, final review). Includes required fields, edit-step navigation, checkbox consents, and preview completion state.
