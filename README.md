@@ -93,3 +93,10 @@ These are UI-only previews. Reporting is not delivered to moderators, status fee
 - Added `src/application.js`, `src/application.css`, `src/admin.js`, and `src/admin.css`.
 
 These are frontend-only concepts. The provider application does not transmit or store personal information. The admin panel is not authenticated, uses placeholder records, and does not update statuses or publish providers. Do not enter real applicant or confidential data into this preview. Before production, add secure server-side admin permissions, review/audit logs, a privacy notice and retention policy, and validated application submission.
+
+
+## Supplied logo and demo dashboard sign-in
+
+- The exact Remver logo image supplied in the project conversation is embedded as a WebP data asset in `src/remver-logo.js` and used in the site header/footer, so the frontend can render it without an extra image-hosting dependency.
+- Sign-in preview includes quick access buttons for Business Owner, Service Provider, and Admin Reviewer sample dashboards. These bypass authentication and are strictly for UI demonstration; do not expose this preview access in a production environment.
+- Standard sign-in form also remains a frontend mock. No email/password validation against users, account creation, session, or role permissions exist until backend auth is implemented.
