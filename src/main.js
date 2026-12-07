@@ -1,5 +1,6 @@
 import "./style.css";
 import "./portal.js";
+import "./application.js";
 
 const listings = [
  {name:"Sample Business Advisory (Demo)",tag:"Planning support for founders building their next chapter.",pillar:"START",services:["Business planning","Startup advisory"],location:"Demo location",relations:["Services","Partnerships"],initials:"SB",tone:"lavender"},
