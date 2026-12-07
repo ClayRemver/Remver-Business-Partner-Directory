@@ -12,3 +12,8 @@ footer{padding:45px max(calc((100vw - 1200px)/2),5.5%) 20px}.footer-top{display:
 @media(max-width:380px){.pillar-grid{grid-template-columns:1fr}.hero-visual{transform:scale(.72);margin-left:-35px;margin-right:-35px}.hero-buttons .arrow-link{font-size:11px}.footer-top{grid-template-columns:1fr 1fr}}
 
 .admin-demo-section{padding:75px max(calc((100vw - 1200px)/2),5.5%);background:#eef0f4}.admin-demo-intro{max-width:650px;margin:0 0 28px}.admin-demo-intro h2{font-size:35px;line-height:1.2;letter-spacing:-1.4px;margin:12px 0}.admin-demo-intro p{font-size:13px;line-height:1.7;color:#68717e}
+
+/* Keep the supplied full-word Remver artwork constrained inside the site header. */
+.header .brand{flex:0 0 auto;min-width:0;}
+.header .brand img.remver-logo{display:block;width:185px;height:auto;max-width:100%;max-height:44px;object-fit:contain;object-position:left center;}
+@media(max-width:720px){.header .brand img.remver-logo{width:145px;max-height:36px}}
