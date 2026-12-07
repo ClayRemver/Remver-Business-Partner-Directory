@@ -1,6 +1,8 @@
 import "./style.css";
 import "./portal.js";
 import "./application.js";
+import { REMVER_LOGO } from "./remver-logo.js";
+document.querySelectorAll("[data-remver-logo]").forEach(img=>img.src=REMVER_LOGO);
 
 const listings = [
  {name:"Sample Business Advisory (Demo)",tag:"Planning support for founders building their next chapter.",pillar:"START",services:["Business planning","Startup advisory"],location:"Demo location",relations:["Services","Partnerships"],initials:"SB",tone:"lavender"},
