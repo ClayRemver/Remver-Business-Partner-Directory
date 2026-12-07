@@ -1,3 +1,4 @@
+import "./portal.css";
 const modal=document.getElementById("modal"),content=document.getElementById("modalContent");
 const screens={
 signin:["WELCOME BACK","Sign in to <em>Remver.</em>","Access saved profiles, your directory application, and business connections.",'<form data-preview-form><label>Email address<input type="email" required placeholder="you@company.com"></label><label>Password<input type="password" required placeholder="Password"></label><div class="form-row"><label class="checkline"><input type="checkbox"> Remember me</label><a href="#" data-screen="reset">Forgot password?</a></div><button class="btn btn-red form-submit">Sign in →</button><p class="form-note">Preview only. Authentication is not connected.</p></form><div class="portal-bottom">New to Remver? <a href="#" data-screen="signup">Create an account</a></div>'],
