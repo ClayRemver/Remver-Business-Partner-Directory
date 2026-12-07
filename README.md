@@ -100,3 +100,10 @@ These are frontend-only concepts. The provider application does not transmit or 
 - The exact Remver logo image supplied in the project conversation is embedded as a WebP data asset in `src/remver-logo.js` and used in the site header/footer, so the frontend can render it without an extra image-hosting dependency.
 - Sign-in preview includes quick access buttons for Business Owner, Service Provider, and Admin Reviewer sample dashboards. These bypass authentication and are strictly for UI demonstration; do not expose this preview access in a production environment.
 - Standard sign-in form also remains a frontend mock. No email/password validation against users, account creation, session, or role permissions exist until backend auth is implemented.
+
+
+## Expanded demo dashboards
+
+The owner demo workspace now has navigation concepts for overview, saved profiles, inquiry history, business profile editing, and account settings. The provider workspace has dashboard navigation to profile editing, application status, and account settings. The admin demo console includes tabs for overview, applications, listings, reports, review policy, and settings, with illustrative sample content.
+
+All dashboard actions remain client-side mock interactions. No demo user is authenticated, no sample records are real, and changes/decisions/reports are not persisted. Keep these bypasses and mock dashboards out of production or protect them behind an authenticated staging/demo mode.
