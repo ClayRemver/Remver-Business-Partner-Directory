@@ -76,3 +76,12 @@ The current frontend preview now includes:
 - Demo provider profile preview with a contact/inquiry entry point.
 
 All portal screens use mock/demo content. Forms do not persist data, authentication is not active, emails are not sent, provider approvals are not recorded, and admin actions do not change listings. The demo admin queue is illustrative only. Backend integration and real role/permission enforcement are not implemented.
+
+
+## Latest frontend workflow screens
+
+- Multi-step provider application wizard (About you, Business details, Services & interests, Credentials/consents, final review). Includes required fields, edit-step navigation, checkbox consents, and preview completion state.
+- Admin dashboard preview embedded in the landing page, with navigation concepts for overview, application queue, listings, reports, review policy, and settings; filterable mock application statuses and a review drawer with a checklist, notes, and decision selector.
+- Added `src/application.js`, `src/application.css`, `src/admin.js`, and `src/admin.css`.
+
+These are frontend-only concepts. The provider application does not transmit or store personal information. The admin panel is not authenticated, uses placeholder records, and does not update statuses or publish providers. Do not enter real applicant or confidential data into this preview. Before production, add secure server-side admin permissions, review/audit logs, a privacy notice and retention policy, and validated application submission.
