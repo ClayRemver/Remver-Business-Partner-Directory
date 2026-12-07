@@ -64,3 +64,15 @@ npm run preview
 - Use role-based access and database policies, administrator MFA, rate limiting, bot protection, reporting/moderation, and audit trails in backend phase.
 - A Remver-reviewed listing describes a documented review process; it does not guarantee quality, conduct, or results.
 - Stripe and paid/sponsored listings are planned for later and must remain disabled at launch.
+
+
+## Frontend preview screens added
+
+The current frontend preview now includes:
+- Sign-in, account signup with multi-role selection, and password recovery screens.
+- Owner workspace concept with saved profiles, inquiry list, and business profile entry points.
+- Provider workspace with a pending-review state and profile editor concept.
+- Admin review console concept with application queue, sample statuses, and review action placeholders.
+- Demo provider profile preview with a contact/inquiry entry point.
+
+All portal screens use mock/demo content. Forms do not persist data, authentication is not active, emails are not sent, provider approvals are not recorded, and admin actions do not change listings. The demo admin queue is illustrative only. Backend integration and real role/permission enforcement are not implemented.
